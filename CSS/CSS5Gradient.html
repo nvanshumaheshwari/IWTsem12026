@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient in CSS</title>
+    <style>
+        #grad1{
+            height: 200px;
+            background-image: linear-gradient(to bottom,rgb(2, 2, 137) 1%,rgb(160, 19, 221),rgb(248, 8, 164));
+        }
+        #grad2{
+            height: 200px;
+            background-image: linear-gradient(45deg,rgb(2, 2, 137),rgb(160, 19, 221),rgb(248, 8, 164));
+        }
+        #grad3{
+            height: 200px;
+            background-image: repeating-linear-gradient(145deg,rgb(2, 2, 137) 0px,rgb(160, 19, 221) 10px,rgb(248, 8, 164) 10px,rgb(255, 0, 144) 20px);
+        }
+        #grad4{
+            height: 200px;
+            background-image: repeating-linear-gradient(90deg,rgb(2, 2, 137) 0px,rgb(160, 19, 221) 10px,rgb(248, 8, 164) 10px,rgb(255, 0, 144) 20px);
+        }
+        #grad5{
+            height: 500px;
+            background-image: radial-gradient(circle,rgb(2, 2, 137) 20%,rgba(160, 19, 221, 0.532) 30%,rgb(237, 64, 176)  50%);
+        }
+        #grad6{
+            height: 200px;
+            width: 200px;
+            background-image: conic-gradient(rgb(2, 2, 137) 0deg,rgb(2, 2, 137) 90deg,rgb(160, 19, 221) 90deg,rgb(160, 19, 221) 180deg,rgb(248, 8, 164) 180deg,rgb(248, 8, 164) 270deg,rgb(236, 38, 104) 270deg );
+            border-radius: 50%;
+        }
+        #grad7{
+            height: 200px;
+            width: 200px;
+            background-image: repeating-conic-gradient(yellow 10%,rgb(241, 122, 2) 20%);
+            border-radius: 50%;
+        }
+    </style>
+</head> 
+<body>  
+    <h1>Linear Gradient - top to bottom</h1>
+    <p>this linear gradient starts blue at top,transitioning to purple at the bottom</p>
+
+    <marquee scrollamount="50" direction="down"><div id="grad1"> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2 align="center">Linear Gradient - top to bottom</h2></div></marquee>
+        <br>
+
+        <div id="grad2"> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2 align="center">Linear Gradient - 45 degree angle</h2></div>
+        <br>
+
+        <div id="grad3"> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2 align="center">Linear Gradient - 145 degree angle </h2></div>
+        <br>
+            
+        <div id="grad4" > 
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2 align="center">Linear Gradient - 90 degree angle </h2></div>
+        <br>
+
+        <div id="grad5"> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2 align="center">Linear Gradient - Radial Gradient - circle</h2></div>
+        <br>
+
+        <div id="grad6"> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2 align="center">Conic Gradient</h2></div>
+        <br>
+
+        <div id="grad7"> 
+        <br>
+        <br>
+        <br>
+        <h2 align="center"> Repeating Conic Gradient</h2></div>
+    
+</body>
+</html>

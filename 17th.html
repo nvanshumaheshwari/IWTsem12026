@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body bgcolor="lightpink">
+    <center><font color="lightblue" size="7">  Application Form </font></center>
+    <hr size="5" color="grey" width="400">
+    <form action="" method="GET">
+        <table align="center" cellspacing="5" cellpadding="5">
+            <tr>
+                <td>First Name: </td>
+                <td><input type="text" name="fname" placeholder="Name" size="30" /></td>
+            </tr>
+            <tr>
+                <td> Last Name:</td>
+                <td> <input type="text" name="lname" value="" size="30" /> </td>
+            </tr>
+            <tr>
+                <td> Password:</td>
+                <td> <input type="password" name="pass" required /></td>
+            </tr>
+            <tr>
+                <td>Comments:</td>
+                <td> <textarea rows="8" cols="20" name="comm" placeholder="enter your comments"></textarea> </td>
+            </tr>
+            <tr>
+                <td>Language:</td>
+                <td>
+                    <input type="checkbox" name="cb1" checked/> English
+                    <input type="checkbox" name="cb1" /> Hindi
+                   <input type="checkbox" name="cb1" /> Punjabi
+                </td>
+            </tr>
+            <tr>
+                <td>Gender:</td>
+                        <td><input type="radio" name="g1"/> Male 
+                            <input type="radio" name="g1"/> Female
+                            <input type="radio" name="g1"/> Others
+                        </td>
+            </tr>
+            <tr>
+                <td>select fruit:</td>
+                <td > <select name="s1" id="">
+                    <option >----select----</option>
+                    <option >orange</option>
+                    <option >mango</option>
+                    <option >apple</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>Select Resume: </td>
+                    
+                    <td><input type="file"  required></td>
+            </tr>
+            <tr>
+                <td align="center" colospan="2">
+                    <input type="submit" value="register">
+                    <input type="reset" value="clear">
+                    <input type="button" value="OK">
+                </td>
+            </tr> 
+        </table>
+        <button type="button" onclick="window.location.href='1st.html'  " >  visit my website</button>
+        </table>
+    </form>
+    
+</body>
+</html>

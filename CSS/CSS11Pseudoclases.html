@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSEUDO CLASSES</title>
+    <style>
+        /* p::first-letter{
+            color: red;
+            font-size: 35px;
+            font-weight: bold;
+
+        } */
+        
+        /* p::first-line{
+            color: blue;
+            font-weight: bold;
+        } */
+
+        /* p::before{
+            content: "Note: ";
+            color: crimson; font-weight: bold;
+        } */
+        
+         /* p::after{
+            content: "☑️";
+            color: crimson; font-weight: bold;
+        } */
+
+        input::placeholder{
+            color: gray;
+            font-style: italic;
+        }
+
+        p::selection{
+            background-color:crimson    ;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="Enter your Email"/>
+    <p> Select this text using your mouse </p>
+</body>
+</html>

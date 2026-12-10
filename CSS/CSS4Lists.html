@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lists in CSS</title>
+    <style>
+        ul li ul li{
+            color: rgba(70, 1, 1, 0.678);                      /*ul me jo li h usme ul ke li ka color change kiya h */
+        }
+        .container .special {
+            font-weight: bold;
+            color: darkorchid;
+        }
+        img{
+            opacity: 0.5;
+        }
+        img:hover{
+            opacity: 1.0;
+        }
+    </style>
+</head>
+<body>
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+        <li>
+            item 3
+            <ul>
+                <li>subitem 1</li>
+                <li>subitem 2</li>
+            </ul>
+        </li>
+    </ul>
+    <div class="container">
+        <h1>Title</h1>
+        <p>Paragraph 1</p>
+        <p class="special">Paragraph 2</p>
+    </div>
+    <br>
+    <hr>
+    <h1>Image transparency</h1>
+    <p>the opacity property is ofter used together with the :hover selector to chnage the opacity on mouse-over:</p>
+    <img src="https://th.bing.com/th/id/OIP.t-SsPQ_zyTiADDWrYdMvEwHaDt?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="google img" width="170" height="100" />
+    <br>
+    <img src="https://free-3dtextureshd.com/wp-content/uploads/2025/01/398.jpg.webp" alt="ironman" width="700" height="500"/>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link in CSS</title>
+    <style>
+        /* unvisited link */
+        a:link {background-color: rgba(254, 246, 28, 0.908); color: rgb(5, 57, 198);}
+        /* visited link */
+        a:visited {color: darkblue;}
+        /* mouse over link */
+        a:hover{color: blueviolet;}
+        /* selected link */
+        a:active {color:burlywood}
+        .parent p{color:deeppink; background-color: rgb(135, 169, 234);}
+        div p{ color: firebrick;}
+        div>p{ color: deepskyblue;}
+    </style>
+</head>
+<body>
+    <a href="/IWT_class1/PICTURES/dogesh.png"> Welcome to the PROTEST </a>
+
+    <div class="parent">
+        <p>bacho (child) wala paragraph</p>
+    </div>
+    <div>
+        <section>
+            <p> this is younger bacha .... p inside section inside div </p>
+        </section>
+        <p> nested paragraph </p>
+    </div>
+    
+</body>
+</html> 

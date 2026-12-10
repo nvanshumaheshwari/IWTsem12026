@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Overflow in CSS</title>
+
+    <style>
+        div {
+            width: 150px;
+            border: 1px solid #000000;
+            
+        }
+        div.a{
+            overflow-wrap: normal;
+        }
+        div.b{
+            overflow-wrap: break-word;
+            visibility: hidden; 
+        }
+        div.c{
+            overflow-wrap: anywhere;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="a">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam enim cum iusto quisquam eaqueconsectetuquosobcaecatreiciendis alias magni adipisci minus aspernatur quasi, voluptate minima eveniet, iste incidunt modi.
+    </div>
+    <br>
+    <div class="b">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam enim cum iusto quisquam eaqueconsectetuquosobcaecatreiciendis alias magni adipisci minus aspernatur quasi, voluptate minima eveniet, iste incidunt modi.
+    </div>
+    <br>
+    <div class="c">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam enim cum iusto quisquam eaqueconsectetuquosobcaecatreiciendis alias magni adipisci minus aspernatur quasi, voluptate minima eveniet, iste incidunt modi.
+    </div>
+</body>
+</html>

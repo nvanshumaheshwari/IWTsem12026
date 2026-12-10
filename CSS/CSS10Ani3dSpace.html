@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> 3D SPACE ANIMATIONS</title>
+    <style>
+        body{
+            margin: 0;
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: #a4b7ce;
+        }
+        .cube{
+            position: relative;
+            width: 150px;
+            height: 150px;
+            transform-style: preserve-3d;
+            animation: rotate 5s infinite linear;
+        }
+        .face{
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: rgb(116, 10, 216);
+            border: 2px solid #0700004d;
+            text-align: center;
+            line-height: 150px;
+            font-size: 20px;
+            color: #fff;
+        }
+        .front {transform: translateZ(75px); background: red;}
+        .back {transform: rotateY(180deg) translateZ(75px); background: blue;}
+        .right {transform: rotateY(90deg) translateZ(75px); background: rgb(52, 233, 52);}
+        .left {transform: rotateY(-90deg) translateZ(75px); background: yellow; color: #000;}
+        .top {transform: rotateX(90deg) translateZ(75px); background: orange;}
+        .bottom {transform: rotateX(-90deg) translateZ(75px); background: rgb(244, 58, 244);}
+
+        @keyframes rotate{
+            from {transform: rotateX(0deg) rotateY(0deg);}
+            to {transform: rotateX(360deg) rotateY(360deg);}
+        }
+
+    </style>
+</head>
+<body>
+    <div class="cube">
+        <div class="face front">AAO</div>
+        <div class="face back">BHEN</div>
+        <div class="face right">MILKE</div>
+        <div class="face left">CHUGLI</div>
+        <div class="face top">KARE</div>
+        <div class="face bottom">TEA TEA</div>
+    </div>
+</body>
+</html>
